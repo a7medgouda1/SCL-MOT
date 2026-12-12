@@ -1,0 +1,19 @@
+{
+  "written_before_any_run": "2026-12-11 (UTC), before any run of this folder",
+  "purpose": "Reviewer R1.5 follow-up. Under halved scores ConfTrack returned no track because no score reached its 0.60 gate (Data S14), which a reviewer can read as a trivial failure. This check uses a milder, nonlinear shift under which ConfTrack still receives candidates (original score >= 0.843 passes 0.60), so its degradation can be compared with ByteTrack with and without SCL on a non-degenerate stream.",
+  "transform": "pow3: s -> s**3 on every published candidate score, boxes unchanged; identical to the pow3 transform of Table 9 (tools/v7/external/mot17_bytetrack_v7.py TRANSFORMS['pow3']). Chosen instead of x0.8 because the matching ByteTrack arms already exist for it in the stored phase1 records (BY_official_st_V7f_t_pow3, BY_official_st_NATIVE_t_pow3), so no ByteTrack arm is rerun.",
+  "sequences": {"MOT17-02-FRCNN": 299, "MOT17-04-FRCNN": 524, "MOT17-05-FRCNN": 418, "MOT17-09-FRCNN": 262, "MOT17-10-FRCNN": 326, "MOT17-11-FRCNN": 449, "MOT17-13-FRCNN": 374},
+  "detections": "Same ST YOLOX-X published candidates as Data S6/S11/S14 (det_sha below).",
+  "systems": {
+    "ConfTrack_pow3_colab": "Same verified ConfTrack release, ReID weights (sha eb2e83af...), CMC files and settings as the original-score run; only the score change; FP32; run on one Colab GPU.",
+    "ConfTrack_orig_colab": "Same runner with no score change, on the same Colab GPU, so the shift effect is measured within one device; also compared with the original MPS ConfTrack result to report the device difference."
+  },
+  "not_run": "AdapTrack is not part of this check (its FP16 T4 pipeline is separate); the paper keeps the halved-score statement for it.",
+  "device": "Google Colab VM with the fastest GPU available at launch (H100, then A100, then G4, then L4); GPU name recorded.",
+  "references": ["phase1 BY_official_st_V7f_t_pow3", "phase1 BY_official_st_NATIVE_t_pow3", "phase1 BY_official_st_V7f", "phase1 BY_official_st_BASELINE", "extra_conftrack_full_match_20261202_v1/AGGREGATE.json (ConfTrack original, MPS)"],
+  "primary": "Pooled HOTA of ByteTrack with SCL on pow3 minus ConfTrack_pow3_colab; paired sequence bootstrap, 10000 draws, seed 42, 95% percentile interval, n = 7 (single primary contrast, no adjustment).",
+  "secondary": "All eight metrics (HOTA DetA AssA MOTA IDF1 FP FN IDS) per sequence and pooled; each system's pow3/original HOTA ratio (ConfTrack ratio within the Colab device); native ByteTrack pow3 minus ConfTrack pow3 with the same bootstrap; number of candidates at or above 0.60 per sequence after the transform.",
+  "evaluator": "TrackEval 12c8791 through tools/v7/mot17_eval_v7.py, as in Data S14.",
+  "reporting": "Report whatever the result is. No change to SCL, hosts or ConfTrack after seeing results; each sequence run once per arm.",
+  "det_sha": "28cf2efb256555eb0adbc1769be225754e4ea0295d114393cab02e02add62e1f"
+}

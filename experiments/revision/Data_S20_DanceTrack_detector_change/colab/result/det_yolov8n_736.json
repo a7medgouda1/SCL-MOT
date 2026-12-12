@@ -1,0 +1,124 @@
+{
+ "detector": "yolov8n",
+ "weights_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+ "suppression": 0.7,
+ "resolution": 736,
+ "floor": 0.01,
+ "person_only": true,
+ "device": "cuda:0",
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "torch": "2.14.1+cu130",
+ "ultralytics": "8.3.200",
+ "seconds": 1280.9729016029999,
+ "per_sequence": {
+  "dancetrack0004": {
+   "frames": 1203,
+   "detections": 10644
+  },
+  "dancetrack0005": {
+   "frames": 1203,
+   "detections": 10470
+  },
+  "dancetrack0007": {
+   "frames": 1203,
+   "detections": 13944
+  },
+  "dancetrack0010": {
+   "frames": 1203,
+   "detections": 9039
+  },
+  "dancetrack0014": {
+   "frames": 1203,
+   "detections": 53078
+  },
+  "dancetrack0018": {
+   "frames": 503,
+   "detections": 11900
+  },
+  "dancetrack0019": {
+   "frames": 2402,
+   "detections": 82411
+  },
+  "dancetrack0025": {
+   "frames": 803,
+   "detections": 20739
+  },
+  "dancetrack0026": {
+   "frames": 302,
+   "detections": 28207
+  },
+  "dancetrack0030": {
+   "frames": 1263,
+   "detections": 27306
+  },
+  "dancetrack0034": {
+   "frames": 923,
+   "detections": 44271
+  },
+  "dancetrack0035": {
+   "frames": 703,
+   "detections": 29224
+  },
+  "dancetrack0041": {
+   "frames": 1003,
+   "detections": 101302
+  },
+  "dancetrack0043": {
+   "frames": 183,
+   "detections": 8938
+  },
+  "dancetrack0047": {
+   "frames": 1203,
+   "detections": 34589
+  },
+  "dancetrack0058": {
+   "frames": 1601,
+   "detections": 18977
+  },
+  "dancetrack0063": {
+   "frames": 1000,
+   "detections": 37556
+  },
+  "dancetrack0065": {
+   "frames": 702,
+   "detections": 16603
+  },
+  "dancetrack0073": {
+   "frames": 703,
+   "detections": 33641
+  },
+  "dancetrack0077": {
+   "frames": 1203,
+   "detections": 27737
+  },
+  "dancetrack0079": {
+   "frames": 1202,
+   "detections": 44405
+  },
+  "dancetrack0081": {
+   "frames": 984,
+   "detections": 72813
+  },
+  "dancetrack0090": {
+   "frames": 1004,
+   "detections": 34892
+  },
+  "dancetrack0094": {
+   "frames": 603,
+   "detections": 44729
+  },
+  "dancetrack0097": {
+   "frames": 1203,
+   "detections": 7119
+  }
+ },
+ "n_detections": 824534,
+ "score_quantiles": {
+  "0.1": 0.012110847048461437,
+  "0.25": 0.016884105280041695,
+  "0.5": 0.03690466284751892,
+  "0.75": 0.19767700135707855,
+  "0.9": 0.7562193870544434
+ },
+ "pickle_sha256": "8034e6e6ec5741d6b08d294f17577ae0dec6f2228f89725ac580941df9eca51b"
+}

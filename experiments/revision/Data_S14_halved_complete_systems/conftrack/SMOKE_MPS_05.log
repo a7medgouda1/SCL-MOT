@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<REPO>/research/final/revision_tvc_2026_12/phase1/namespace_wrapper.py", line 12, in <module>
+    runpy.run_path(script,run_name='__main__')
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "research/final/revision_tvc_2026_12/extra_halved_complete_systems_20261210_v1/conftrack/run_one.py", line 10, in <module>
+    from lib.tracker.base_tracker import BaseTracker
+  File "<REPO>/research/final/revision_tvc_2026_12/extra_conftrack_pilot_20261202_v1/vendor_release/lib/tracker/base_tracker.py", line 8, in <module>
+    from .matching.config_matching import get_matching_fn
+  File "<REPO>/research/final/revision_tvc_2026_12/extra_conftrack_pilot_20261202_v1/vendor_release/lib/tracker/matching/config_matching.py", line 1, in <module>
+    from .matching_strategies import \
+  File "<REPO>/research/final/revision_tvc_2026_12/extra_conftrack_pilot_20261202_v1/vendor_release/lib/tracker/matching/matching_strategies.py", line 8, in <module>
+    from ..cost.cost_matrices import get_iou_cost, get_embedding_cost, get_confidence_fused_cost
+  File "<REPO>/research/final/revision_tvc_2026_12/extra_conftrack_pilot_20261202_v1/vendor_release/lib/tracker/cost/cost_matrices.py", line 5, in <module>
+    from cython_bbox import bbox_overlaps as bbox_ious
+ModuleNotFoundError: No module named 'cython_bbox'

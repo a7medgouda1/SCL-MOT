@@ -1,0 +1,13 @@
+REQUEST_GPU H100 acmot-wr-h100-1796954240
+[colab] Creating session 'acmot-wr-h100-1796954240'...
+[colab] Backend rejected accelerator 'H100'. You may not have quota or entitlement for this accelerator on your account. Try a different one (e.g. --gpu T4) or omit --gpu/--tpu for a CPU runtime.
+REQUEST_GPU A100 acmot-wr-a100-1796954242
+[colab] Creating session 'acmot-wr-a100-1796954242'...
+[colab] Backend returned HTTP 503 while allocating A100. If this is a newly entitled or first-time Colab account, open https://colab.research.google.com/ once in a browser to accept the Colab Terms of Service. Otherwise, capacity for this runtime may be temporarily unavailable; wait and retry, try another accelerator, or check `colab sessions`.
+REQUEST_GPU G4 acmot-wr-g4-1796954438
+[colab] Creating session 'acmot-wr-g4-1796954438'...
+[colab] Backend returned HTTP 503 while allocating G4. If this is a newly entitled or first-time Colab account, open https://colab.research.google.com/ once in a browser to accept the Colab Terms of Service. Otherwise, capacity for this runtime may be temporarily unavailable; wait and retry, try another accelerator, or check `colab sessions`.
+REQUEST_GPU L4 acmot-wr-l4-1796954633
+[colab] Creating session 'acmot-wr-l4-1796954633'...
+[colab] Allocation refused (precondition failed). This can mean too many active sessions, or a temporary usage or capacity limit for the requested runtime. Run `colab stop` to free up a session, wait and retry, or try a different accelerator.
+NO_GPU_ALLOCATED

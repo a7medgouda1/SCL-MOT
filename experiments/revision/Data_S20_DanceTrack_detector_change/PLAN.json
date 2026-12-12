@@ -1,0 +1,20 @@
+{
+  "written_before_any_run": "2026-12-11 (Cairo night), before any detection or metric in this folder",
+  "purpose": "Reviewer follow-up (re-review of V98: R1 major comment 1, new-reviewer major comment 2). Test the frozen SCL on held-out data with real detector changes and no synthetic score transform. Data S16 used DanceTrack val with TrackTrack's released YOLOX detections and a synthetic halving; here the detector itself changes.",
+  "exposure": "Same as Data S16 (extra_dancetrack_heldout_20261210_v1/EXPOSURE.md): DanceTrack val was never used in SCL development; it was used after the freeze for external-tracker checks and for Data S16 (TrackTrack YOLOX detections only). No result with the two detectors below exists before this plan.",
+  "dataset": "DanceTrack val, 25 sequences, 25,508 frames; images from the official val.zip (huggingface noahcao/dancetrack), GT and seqinfo as in Data S16.",
+  "detectors": {
+    "yolov8n": "COCO YOLOv8n (sha256 f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36), the same weights and repository adapter as the KITTI runs: resolution 736, confidence floor 0.01, NMS IoU 0.7, classes [0,2,5,7] then person (class 0) kept.",
+    "rtdetr_l": "COCO RT-DETR-L (sha256 6de60b10d4bc566f00cda0f5b4d64afe4b66d48dc9695d2171effb7859d8e73f), same adapter settings as the KITTI runs: resolution 736, floor 0.01, adapter default suppression 0.45, person kept.",
+    "note": "Neither detector was trained or tuned on DanceTrack; their score scales differ from the TrackTrack YOLOX detections of Data S16, which is the point of the check. Detections are computed once on one Colab GPU (fastest available: H100 > A100 > G4 > L4), FP32, and stored with their sha256; both arms of every contrast use the same stored detections."
+  },
+  "hosts": "The three MOT17 host contracts of Data S16, unchanged: ByteTrack official, ByteTrack library, OC-SORT.",
+  "arms": "Original detector scores only (no transform). NATIVE (registered pass-through), V7f (frozen SCL), and threshold adaptation only (V7f@scores=raw@rescue=none@motion=False@dup=none@dup_clean=none, the Table 12 arm). 2 detectors x 3 hosts x 3 arms = 18 runs, one run each. Runner = copy of Data S16 run_dance.py with only the detection source and arm list changed; motion cue None, as in Data S16.",
+  "statistics": {
+    "primary": "Pooled HOTA, V7f minus NATIVE, for each of the 6 detector-host cells; paired sequence bootstrap over 25 sequences, 10,000 draws, seed 42, 95% percentile interval, two-sided bootstrap p; Holm over the 6 primary contrasts.",
+    "secondary": "V7f minus threshold-adaptation-only, 6 contrasts, same bootstrap, Holm over these 6 separately. Descriptive: DetA AssA MOTA IDF1 IDS FP FN; per-sequence wins/ties/losses (tie |dHOTA|<0.01); frame mode counts; share of candidates at or above each host's association gate per detector."
+  },
+  "evaluator": "TrackEval 12c8791 via tools/v7/recent/te_eval.py (MotChallenge2DBox, pedestrian), as in Data S16.",
+  "reporting": "Report whatever the result is, in the main text. No change to SCL, hosts, detectors or settings after seeing any metric.",
+  "halt": "Abort on LOCK_BEFORE mismatch (12/12), weight or detection hash mismatch, missing sequences or frames, or evaluator failure."
+}

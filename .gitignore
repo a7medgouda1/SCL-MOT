@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+/data/
+/external/
+/third_party/
+/outputs/
+*.pt
+*.pth
+*.pkl
+*.pickle
+.DS_Store

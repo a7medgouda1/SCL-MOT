@@ -1,0 +1,10 @@
+REQUEST_GPU H100 acmot-dt-h100-1797023183
+[colab] Creating session 'acmot-dt-h100-1797023183'...
+[colab] Backend rejected accelerator 'H100'. You may not have quota or entitlement for this accelerator on your account. Try a different one (e.g. --gpu T4) or omit --gpu/--tpu for a CPU runtime.
+REQUEST_GPU A100 acmot-dt-a100-1797023186
+[colab] Creating session 'acmot-dt-a100-1797023186'...
+[colab] Session READY.
+ALLOCATED A100 acmot-dt-a100-1797023186 2026-12-11T21:09:13Z
+RESULT_DOWNLOADED 2026-12-11T21:33:08Z
+[colab] Stopping session 'acmot-dt-a100-1797023186'...
+[colab] Session terminated.

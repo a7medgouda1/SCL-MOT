@@ -1,0 +1,119 @@
+Skip loading parameter 'heads.weight' to the model due to incompatible shapes: (487, 2048) in the checkpoint but (0, 2048) in the model! You might want to double check if this is expected.
+
+Loading tracker "ConfTrack"...
+
+Loading feature_extractor "FastReID"...
+	cfg_file: sbs_S50.yml, weights_file: mot17_sbs_S50.pth
+	pretrained extractor weights "mot17_sbs_S50.pth" are loaded!
+Loading CMC model "file" on "MOT17-02-FRCNN"...
+	CMC model loaded!
+tracked 30 /299 ReID calls 0 sec 4.3
+tracked 60 /299 ReID calls 0 sec 7.0
+tracked 90 /299 ReID calls 0 sec 9.6
+tracked 120 /299 ReID calls 0 sec 12.2
+tracked 150 /299 ReID calls 0 sec 14.8
+tracked 180 /299 ReID calls 0 sec 17.7
+tracked 210 /299 ReID calls 0 sec 20.6
+tracked 240 /299 ReID calls 0 sec 23.9
+tracked 270 /299 ReID calls 0 sec 27.3
+TRACKER_OK 299 reid calls 0 embeddings 0 sec 30.338323499978287
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 1 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating ConfTrackHalved
+
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+{
+  "status": "COMPLETE_HALVED",
+  "sequence": "MOT17-02-FRCNN",
+  "frames": 299,
+  "ConfTrackHalved": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "MOTA": 0.0,
+    "IDF1": 0.0,
+    "IDS": 0,
+    "FP": 0,
+    "FN": 9880,
+    "Precision": 0.0,
+    "Recall": 0.0,
+    "Frag": 0
+  },
+  "reference": {
+    "BY_official_st_NATIVE_t_scale05": {
+      "cache_sha256": "4b6c03ec112a1610d1905dbac11b2c750677b76bc04bf44b1d06e413651466ee",
+      "scores": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "IDS": 0,
+        "FP": 0,
+        "FN": 9880,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Frag": 0
+      }
+    },
+    "BY_official_st_V7f_t_scale05": {
+      "cache_sha256": "9b426d1a1c1a84e4dd28d58fee8251838c3e22f49c68b8cf7208267280bfeb6b",
+      "scores": {
+        "HOTA": 45.12575370723628,
+        "DetA": 47.90850471813493,
+        "AssA": 43.22990869268824,
+        "MOTA": 54.64574898785425,
+        "IDF1": 54.21823617339312,
+        "IDS": 90,
+        "FP": 678,
+        "FN": 3713,
+        "Precision": 90.09495982468955,
+        "Recall": 62.41902834008097,
+        "Frag": 167
+      }
+    }
+  },
+  "pilot_device": "mps",
+  "reid_calls": 0,
+  "embeddings": 0,
+  "plan_sha256": "f8fb9f647798850622475c9b08c84a75771d259e031b3a70aa24d96bbaaa934c",
+  "detections_sha256": "28cf2efb256555eb0adbc1769be225754e4ea0295d114393cab02e02add62e1f",
+  "prediction_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "weights_sha256": "eb2e83afe774c85f20b735a7fabc423659c022387187eba449419c18dd6b4fa9",
+  "cmc_sha256": "fbe84bdcdb035baba3266050e927ce34ad1a64c48a1a0b66fb8f0dd545be00a7",
+  "frozen_files_match": 12
+}
+exit 0

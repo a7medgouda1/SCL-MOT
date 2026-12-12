@@ -1,0 +1,13 @@
+DS_yolov8n_official_NATIVE done 12.9 s {'cold': 25, 'clean': 25483}
+DS_yolov8n_official_V7f done 28.9 s {'cold': 25, 'clean': 23573, 'noisy': 1910}
+DS_yolov8n_official_THR done 20.2 s {'cold': 25, 'clean': 21916, 'noisy': 3567}
+DS_yolov8n_ultra_NATIVE done 18.4 s {'cold': 25, 'clean': 25483}
+DS_yolov8n_ultra_V7f done 22.8 s {'cold': 25, 'clean': 23604, 'noisy': 1879}
+DS_yolov8n_ultra_THR done 18.7 s {'cold': 25, 'clean': 21916, 'noisy': 3567}
+<PROJECTS>/acmot_external/OC_SORT/trackers/ocsort_tracker/ocsort.py:124: SyntaxWarning: invalid escape sequence '\D'
+  Estimate the track speed direction with observations \Delta t steps away
+DS_yolov8n_ocsort_NATIVE done 16.2 s {'cold': 25, 'clean': 25483}
+DS_yolov8n_ocsort_V7f done 22.7 s {'cold': 25, 'clean': 23549, 'noisy': 1934}
+DS_yolov8n_ocsort_THR done 17.6 s {'cold': 25, 'clean': 21916, 'noisy': 3567}
+TRACKING DONE yolov8n 179 s
+exit 0

@@ -1,0 +1,14 @@
+V7f-NATIVE yolov8n_official -0.167 [-0.874, 0.497] holm 0.6252 [9, 2, 14]
+V7f-NATIVE yolov8n_ultra 0.08 [0.007, 0.185] holm 0.125 [10, 10, 5]
+V7f-NATIVE yolov8n_ocsort 4.138 [2.798, 5.537] holm 0.0 [23, 0, 2]
+V7f-NATIVE rtdetr_l_official -0.485 [-1.319, 0.065] holm 0.3018 [8, 6, 11]
+V7f-NATIVE rtdetr_l_ultra 0.357 [-0.056, 0.916] holm 0.3018 [11, 11, 3]
+V7f-NATIVE rtdetr_l_ocsort 1.35 [0.082, 2.586] holm 0.148 [16, 0, 9]
+V7f-THR yolov8n_official 0.064 [-0.092, 0.262] holm 0.9852
+V7f-THR yolov8n_ultra -0.236 [-0.533, -0.029] holm 0.0408
+V7f-THR yolov8n_ocsort 2.981 [2.502, 3.508] holm 0.0
+V7f-THR rtdetr_l_official -0.036 [-0.296, 0.185] holm 0.9852
+V7f-THR rtdetr_l_ultra -0.189 [-0.393, -0.042] holm 0.0056
+V7f-THR rtdetr_l_ocsort 1.745 [0.745, 2.743] holm 0.005
+AGGREGATE DONE
+exit 0

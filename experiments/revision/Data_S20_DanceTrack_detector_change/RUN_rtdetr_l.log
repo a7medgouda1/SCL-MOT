@@ -1,0 +1,13 @@
+DS_rtdetr_l_official_NATIVE done 21.5 s {'cold': 25, 'clean': 25483}
+DS_rtdetr_l_official_V7f done 42.2 s {'cold': 25, 'noisy': 2003, 'clean': 23480}
+DS_rtdetr_l_official_THR done 21.1 s {'cold': 25, 'noisy': 2956, 'clean': 22527}
+DS_rtdetr_l_ultra_NATIVE done 25.5 s {'cold': 25, 'clean': 25483}
+DS_rtdetr_l_ultra_V7f done 37.3 s {'cold': 25, 'noisy': 2047, 'clean': 23436}
+DS_rtdetr_l_ultra_THR done 24.8 s {'cold': 25, 'noisy': 2956, 'clean': 22527}
+<PROJECTS>/acmot_external/OC_SORT/trackers/ocsort_tracker/ocsort.py:124: SyntaxWarning: invalid escape sequence '\D'
+  Estimate the track speed direction with observations \Delta t steps away
+DS_rtdetr_l_ocsort_NATIVE done 15.1 s {'cold': 25, 'clean': 25483}
+DS_rtdetr_l_ocsort_V7f done 26.3 s {'cold': 25, 'noisy': 1967, 'clean': 23516}
+DS_rtdetr_l_ocsort_THR done 15.8 s {'cold': 25, 'noisy': 2956, 'clean': 22527}
+TRACKING DONE rtdetr_l 230 s
+exit 0

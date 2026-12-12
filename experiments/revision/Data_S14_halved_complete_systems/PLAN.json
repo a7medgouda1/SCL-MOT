@@ -1,0 +1,15 @@
+{
+  "written_before_any_run": "2026-12-10T22:05Z",
+  "purpose": "Reviewer-facing check: do the complete-system comparators (ConfTrack, AdapTrack) recover under the same synthetic score halving that Table 6 applies to ByteTrack/OC-SORT with and without SCL?",
+  "sequences": {"MOT17-02-FRCNN": 299, "MOT17-04-FRCNN": 524, "MOT17-05-FRCNN": 418, "MOT17-09-FRCNN": 262, "MOT17-10-FRCNN": 326, "MOT17-11-FRCNN": 449, "MOT17-13-FRCNN": 374},
+  "condition": "Same ST YOLOX-X published candidates (det_sha below), GT, evaluator (TrackEval 12c8791) and comparator settings as the original-score full runs; only change: score s -> 0.5*clip(s,1e-6,1-1e-6), identical to the scale05 transform used for BY_official_st_*_t_scale05. No score floor added. No tuning, each sequence run once.",
+  "systems": {
+    "ConfTrackHalved": "runner = copy of extra_conftrack_full_match_20261202_v1/run_one.py with the score change only; same verified release, ReID weights, CMC files; device MPS, FP32 (same device as its original-score run).",
+    "AdapTrackHalved": "same verified release and pipeline as the original-score AdapTrack run (FP16 ReID on a Tesla T4, motion files, AFLink and interpolation); only the score change; GPU name recorded; same GPU type as its original-score run."
+  },
+  "references": ["phase1 BY_official_st_V7f_t_scale05", "phase1 BY_official_st_NATIVE_t_scale05", "original-score ConfTrackFull and AdapTrack results"],
+  "primary": "Pooled HOTA of each comparator on halved scores minus BY_official_st_V7f_t_scale05; paired sequence bootstrap, 10000 draws, seed 42, 95% percentile interval; Holm over the two primary contrasts.",
+  "secondary": "DetA AssA MOTA IDF1 FP FN IDS; each comparator halved minus its own original-score result (robustness drop).",
+  "reporting": "Report whatever the result is. No change to SCL, hosts or comparators after seeing results.",
+  "det_sha": "28cf2efb256555eb0adbc1769be225754e4ea0295d114393cab02e02add62e1f"
+}

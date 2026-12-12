@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<REPO>/research/final/revision_tvc_2026_12/phase1/namespace_wrapper.py", line 12, in <module>
+    runpy.run_path(script,run_name='__main__')
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "research/final/revision_tvc_2026_12/extra_halved_complete_systems_20261210_v1/conftrack/run_one.py", line 14, in <module>
+    import trackeval
+ModuleNotFoundError: No module named 'trackeval'
+exit 1

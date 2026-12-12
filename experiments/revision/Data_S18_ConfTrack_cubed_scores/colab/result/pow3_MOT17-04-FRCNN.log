@@ -1,0 +1,39 @@
+Skip loading parameter 'heads.weight' to the model due to incompatible shapes: (487, 2048) in the checkpoint but (0, 2048) in the model! You might want to double check if this is expected.
+
+Loading tracker "ConfTrack"...
+
+Loading feature_extractor "FastReID"...
+	cfg_file: sbs_S50.yml, weights_file: mot17_sbs_S50.pth
+	pretrained extractor weights "mot17_sbs_S50.pth" are loaded!
+Loading CMC model "file" on "MOT17-04-FRCNN"...
+	CMC model loaded!
+MOT17-04-FRCNN pow3 tracked 100 /524 ReID calls 100 sec 27.6
+MOT17-04-FRCNN pow3 tracked 200 /524 ReID calls 200 sec 52.8
+MOT17-04-FRCNN pow3 tracked 300 /524 ReID calls 300 sec 78.2
+MOT17-04-FRCNN pow3 tracked 400 /524 ReID calls 400 sec 105.1
+MOT17-04-FRCNN pow3 tracked 500 /524 ReID calls 500 sec 132.3
+TRACKER_OK MOT17-04-FRCNN pow3 524 reid calls 524 embeddings 20362 sec 139.0961398899999
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 1 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating ConfTrack_pow3_colab
+
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+{"sequence": "MOT17-04-FRCNN", "transform": "pow3", "candidates_at_or_above_high_thr": 20362, "device": "NVIDIA L4"} HOTA 78.52527903868317
+exit 0

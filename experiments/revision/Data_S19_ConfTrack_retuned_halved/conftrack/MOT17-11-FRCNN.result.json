@@ -1,0 +1,61 @@
+{
+  "status": "COMPLETE_HALVED_RETUNED",
+  "sequence": "MOT17-11-FRCNN",
+  "frames": 449,
+  "ConfTrackHalvedRetuned": {
+    "HOTA": 67.49648426207688,
+    "DetA": 62.475560065291404,
+    "AssA": 73.0447581112195,
+    "MOTA": 69.05025459375692,
+    "IDF1": 80.62015503875969,
+    "IDS": 8,
+    "FP": 693,
+    "FN": 697,
+    "Precision": 84.64436073565255,
+    "Recall": 84.56940447199469,
+    "Frag": 54
+  },
+  "reference": {
+    "BY_official_st_NATIVE_t_scale05": {
+      "cache_sha256": "4b6c03ec112a1610d1905dbac11b2c750677b76bc04bf44b1d06e413651466ee",
+      "scores": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "IDS": 0,
+        "FP": 0,
+        "FN": 4517,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Frag": 0
+      }
+    },
+    "BY_official_st_V7f_t_scale05": {
+      "cache_sha256": "9b426d1a1c1a84e4dd28d58fee8251838c3e22f49c68b8cf7208267280bfeb6b",
+      "scores": {
+        "HOTA": 64.3371520543858,
+        "DetA": 64.3618712457769,
+        "AssA": 64.4548270443637,
+        "MOTA": 71.59619216294001,
+        "IDF1": 73.59868111163448,
+        "IDS": 17,
+        "FP": 362,
+        "FN": 904,
+        "Precision": 90.89308176100629,
+        "Recall": 79.98671684746513,
+        "Frag": 27
+      }
+    }
+  },
+  "pilot_device": "mps",
+  "reid_calls": 449,
+  "embeddings": 4102,
+  "plan_sha256": "20b13cf429cba87ab6a04773e15493ec2ea52852f424f40fe08759d41a941f65",
+  "detections_sha256": "28cf2efb256555eb0adbc1769be225754e4ea0295d114393cab02e02add62e1f",
+  "prediction_sha256": "0cdd81ed24e566e84a740a2a2ac7a7c9b5b512786ed50553ae74c49b9095bac2",
+  "weights_sha256": "eb2e83afe774c85f20b735a7fabc423659c022387187eba449419c18dd6b4fa9",
+  "cmc_sha256": "db9c5c0fcb02e849d470a181c5a26659dee4646bf8e5fcd8356135cbe475c2d7",
+  "frozen_files_match": 12
+}

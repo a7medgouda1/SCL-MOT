@@ -1,0 +1,36 @@
+Skip loading parameter 'heads.weight' to the model due to incompatible shapes: (487, 2048) in the checkpoint but (0, 2048) in the model! You might want to double check if this is expected.
+
+Loading tracker "ConfTrack"...
+
+Loading feature_extractor "FastReID"...
+	cfg_file: sbs_S50.yml, weights_file: mot17_sbs_S50.pth
+	pretrained extractor weights "mot17_sbs_S50.pth" are loaded!
+Loading CMC model "file" on "MOT17-09-FRCNN"...
+	CMC model loaded!
+MOT17-09-FRCNN orig tracked 100 /262 ReID calls 100 sec 16.3
+MOT17-09-FRCNN orig tracked 200 /262 ReID calls 200 sec 31.9
+TRACKER_OK MOT17-09-FRCNN orig 262 reid calls 262 embeddings 2331 sec 41.63540832599995
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 1 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating ConfTrack_orig_colab
+
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+{"sequence": "MOT17-09-FRCNN", "transform": "orig", "candidates_at_or_above_high_thr": 2331, "device": "NVIDIA L4"} HOTA 67.52336127826088
+exit 0

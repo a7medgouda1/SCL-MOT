@@ -1,0 +1,22 @@
+{
+  "written_before_any_run": "2026-12-11 (UTC), before any run of this folder",
+  "kind": "Exploratory reviewer follow-up (R1.3), post-freeze one-factor sensitivity of two more constants in the same KITTI setting as Data S15. Not model selection; the frozen V7f values are not changed whatever the result.",
+  "why": "Data S15 varied only the mode cutoff and the tolerance cap. R1.3 names the window length W explicitly, and the rescue increment has no selection record (Table 4). The MOT17 window check (Data S7) stayed clean, so W was never tested in noisy mode.",
+  "dataset": "KITTI tracking training, 21 sequences (BoT-SORT 20, without 0020, as in the paper); car and pedestrian; original (native) detector scores, as in Data S15.",
+  "cells": "2 detectors (yolov8, rtdetr) x 3 hosts (bytetrack, ocsort, botsort) x 4 variants = 24 comparisons, each versus the frozen V7f on the same detector, host and machine.",
+  "variants": {
+    "w05": "score window W = 5 frames instead of 10 (V7Spec.window override through the frozen systems table; no code edit).",
+    "w20": "score window W = 20 frames.",
+    "inc0005": "rescue increment 0.0005 instead of 0.001: the rescued score is floor + 0.0005. Implemented as a subclass whose step() is the frozen step() source with the literal 1e-3 of the rescue assignment replaced by an attribute (exactly 3 occurrences, asserted); frozen file unchanged.",
+    "inc005": "rescue increment 0.005."
+  },
+  "equivalence_check": "Before the 24 comparisons, on yolov8/ocsort (21 sequences): W=10 and increment=0.001 through the same mechanisms must reproduce the frozen V7f tracks byte for byte; abort otherwise.",
+  "reference": "Frozen V7f is re-run on the same machine for every cell and is the paired reference. Its pooled HOTA is compared with the Mac phase6 C4 value and the difference is reported; a platform difference does not abort, because every contrast is within one machine.",
+  "exercise_check": "Per cell: frame mode counts (cold/clean/noisy) and the total number of rescued candidates (audit n_rescued) for the reference and every variant, to show the noisy branch and the rescue step were exercised.",
+  "statistics": "Primary: class-averaged HOTA difference (variant minus frozen) per cell; paired sequence bootstrap, 10,000 draws, seed 42, 95% percentile interval; Holm over these 24 two-sided HOTA comparisons. Secondary, descriptive: DetA, AssA, MOTA, IDF1, FP, FN, IDS. Same code as Data S15.",
+  "evaluator": "TrackEval 12c8791 (same as V96).",
+  "device": "Google Colab VM with the fastest GPU available at launch (H100, then A100, then G4, then L4), one VM for all arms so every pair shares the machine; the hosts run on CPU in this protocol. Package versions pinned to the Mac environment: numpy 2.2.6, scipy 1.18.1, opencv-python 4.11.0.86, lap 0.5.13, filterpy 1.4.5, cython_bbox 0.1.5, ultralytics 8.3.200.",
+  "images": "BoT-SORT needs the KITTI frames. They are fetched on the VM from the official KITTI tracking image archive and every PNG of sequences 0000-0019 must match the SHA-256 manifest of the Mac copy; abort the BoT-SORT cells otherwise.",
+  "halt": "Abort on lock mismatch (12/12), failed equivalence check, image-manifest mismatch or evaluator failure; keep failed rows. No extra values chosen after seeing results.",
+  "reporting": "Report whatever the result is, with the max absolute HOTA change, any Holm-significant cell and the IDS change per cell."
+}

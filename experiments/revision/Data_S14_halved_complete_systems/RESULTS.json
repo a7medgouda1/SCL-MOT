@@ -1,0 +1,379 @@
+{
+  "status": "COMPLETE",
+  "plan_sha256": "f8fb9f647798850622475c9b08c84a75771d259e031b3a70aa24d96bbaaa934c",
+  "pooled": {
+    "ConfTrackHalved": {
+      "HOTA": 0.0,
+      "DetA": 0.0,
+      "AssA": 0.0,
+      "MOTA": 0.0,
+      "IDF1": 0.0,
+      "FP": 0.0,
+      "FN": 53890.0,
+      "IDS": 0.0
+    },
+    "AdapTrackHalved": {
+      "HOTA": 0.0,
+      "DetA": 0.0,
+      "AssA": 0.0,
+      "MOTA": 0.0,
+      "IDF1": 0.0,
+      "FP": 0.0,
+      "FN": 53890.0,
+      "IDS": 0.0
+    },
+    "BY_official_st_V7f_t_scale05": {
+      "HOTA": 66.16614380361504,
+      "DetA": 64.7960196384405,
+      "AssA": 68.1429344317358,
+      "MOTA": 75.31452959732789,
+      "IDF1": 77.20087560904258,
+      "FP": 2178.0,
+      "FN": 10827.0,
+      "IDS": 298.0
+    },
+    "BY_official_st_NATIVE_t_scale05": {
+      "HOTA": 0.0,
+      "DetA": 0.0,
+      "AssA": 0.0,
+      "MOTA": 0.0,
+      "IDF1": 0.0,
+      "FP": 0.0,
+      "FN": 53890.0,
+      "IDS": 0.0
+    }
+  },
+  "per_sequence": {
+    "MOT17-02-FRCNN": {
+      "ConfTrackHalved": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 9880.0,
+        "IDS": 0.0
+      },
+      "AdapTrackHalved": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 9880.0,
+        "IDS": 0.0
+      },
+      "BY_official_st_V7f_t_scale05": {
+        "HOTA": 45.12575370723628,
+        "DetA": 47.90850471813493,
+        "AssA": 43.22990869268824,
+        "MOTA": 54.64574898785425,
+        "IDF1": 54.21823617339312,
+        "FP": 678.0,
+        "FN": 3713.0,
+        "IDS": 90.0
+      },
+      "BY_official_st_NATIVE_t_scale05": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 9880.0,
+        "IDS": 0.0
+      }
+    },
+    "MOT17-04-FRCNN": {
+      "ConfTrackHalved": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 24178.0,
+        "IDS": 0.0
+      },
+      "AdapTrackHalved": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 24178.0,
+        "IDS": 0.0
+      },
+      "BY_official_st_V7f_t_scale05": {
+        "HOTA": 79.09392032827064,
+        "DetA": 77.71867373116737,
+        "AssA": 80.84205907284712,
+        "MOTA": 88.89899909008189,
+        "IDF1": 91.49147038356915,
+        "FP": 862.0,
+        "FN": 1795.0,
+        "IDS": 27.0
+      },
+      "BY_official_st_NATIVE_t_scale05": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 24178.0,
+        "IDS": 0.0
+      }
+    },
+    "MOT17-05-FRCNN": {
+      "ConfTrackHalved": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 3357.0,
+        "IDS": 0.0
+      },
+      "AdapTrackHalved": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 3357.0,
+        "IDS": 0.0
+      },
+      "BY_official_st_V7f_t_scale05": {
+        "HOTA": 61.89363846734061,
+        "DetA": 62.17076836906992,
+        "AssA": 61.8411754248816,
+        "MOTA": 74.47125409591897,
+        "IDF1": 79.57446808510639,
+        "FP": 105.0,
+        "FN": 709.0,
+        "IDS": 43.0
+      },
+      "BY_official_st_NATIVE_t_scale05": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 3357.0,
+        "IDS": 0.0
+      }
+    },
+    "MOT17-09-FRCNN": {
+      "ConfTrackHalved": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 2879.0,
+        "IDS": 0.0
+      },
+      "AdapTrackHalved": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 2879.0,
+        "IDS": 0.0
+      },
+      "BY_official_st_V7f_t_scale05": {
+        "HOTA": 64.03710213494392,
+        "DetA": 68.30692185690123,
+        "AssA": 60.06561593832338,
+        "MOTA": 80.51406738450851,
+        "IDF1": 75.90961317502872,
+        "FP": 6.0,
+        "FN": 542.0,
+        "IDS": 13.0
+      },
+      "BY_official_st_NATIVE_t_scale05": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 2879.0,
+        "IDS": 0.0
+      }
+    },
+    "MOT17-10-FRCNN": {
+      "ConfTrackHalved": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 5923.0,
+        "IDS": 0.0
+      },
+      "AdapTrackHalved": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 5923.0,
+        "IDS": 0.0
+      },
+      "BY_official_st_V7f_t_scale05": {
+        "HOTA": 48.27351759675181,
+        "DetA": 52.39914550177475,
+        "AssA": 44.997523538183884,
+        "MOTA": 64.81512746918791,
+        "IDF1": 56.710812413520465,
+        "FP": 132.0,
+        "FN": 1860.0,
+        "IDS": 92.0
+      },
+      "BY_official_st_NATIVE_t_scale05": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 5923.0,
+        "IDS": 0.0
+      }
+    },
+    "MOT17-11-FRCNN": {
+      "ConfTrackHalved": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 4517.0,
+        "IDS": 0.0
+      },
+      "AdapTrackHalved": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 4517.0,
+        "IDS": 0.0
+      },
+      "BY_official_st_V7f_t_scale05": {
+        "HOTA": 64.3371520543858,
+        "DetA": 64.3618712457769,
+        "AssA": 64.4548270443637,
+        "MOTA": 71.59619216294001,
+        "IDF1": 73.59868111163448,
+        "FP": 362.0,
+        "FN": 904.0,
+        "IDS": 17.0
+      },
+      "BY_official_st_NATIVE_t_scale05": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 4517.0,
+        "IDS": 0.0
+      }
+    },
+    "MOT17-13-FRCNN": {
+      "ConfTrackHalved": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 3156.0,
+        "IDS": 0.0
+      },
+      "AdapTrackHalved": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 3156.0,
+        "IDS": 0.0
+      },
+      "BY_official_st_V7f_t_scale05": {
+        "HOTA": 49.67262504920725,
+        "DetA": 46.11779391796903,
+        "AssA": 53.625080227519604,
+        "MOTA": 57.129277566539926,
+        "IDF1": 64.66970839119223,
+        "FP": 33.0,
+        "FN": 1304.0,
+        "IDS": 16.0
+      },
+      "BY_official_st_NATIVE_t_scale05": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "FP": 0.0,
+        "FN": 3156.0,
+        "IDS": 0.0
+      }
+    }
+  },
+  "primary_vs": "BY_official_st_V7f_t_scale05",
+  "primary": {
+    "ConfTrackHalved": {
+      "delta_HOTA": -66.16614380361504,
+      "ci95": [
+        -75.39545908212236,
+        -49.31737792323689
+      ],
+      "p_two_sided_bootstrap": 0.0,
+      "p_holm": 0.0
+    },
+    "AdapTrackHalved": {
+      "delta_HOTA": -66.16614380361504,
+      "ci95": [
+        -75.39545908212236,
+        -49.31737792323689
+      ],
+      "p_two_sided_bootstrap": 0.0,
+      "p_holm": 0.0
+    }
+  },
+  "secondary_drop": {
+    "ConfTrack": {
+      "original_HOTA": 70.74997285298754,
+      "original_source": "extra_conftrack_full_match_20261202_v1/AGGREGATE.json",
+      "halved_HOTA": 0.0,
+      "drop": -70.74997285298754
+    },
+    "AdapTrack": {
+      "original_HOTA": 71.22,
+      "original_source": "manuscript V95 complete-system comparison (Data S11), T4 run",
+      "halved_HOTA": 0.0,
+      "drop": -71.22
+    }
+  },
+  "adaptrack_note": "AdapTrack filters candidates below conf_thresh 0.6 (MOT17) before tracking; after halving no candidate reaches 0.6 (adaptrack/RESULT.json counts), so its output is empty by code path; see adaptrack/DECISION.md.",
+  "conftrack_note": "ConfTrack run on MPS FP32 with the original-score runner and only the score change; see conftrack/RUNNER_NOTE.md."
+}

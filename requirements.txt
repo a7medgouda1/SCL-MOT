@@ -1,0 +1,13 @@
+# Install a torch/torchvision pair for your platform first.
+numpy==2.2.6
+scipy>=1.15
+ultralytics==8.3.200
+lap==0.5.12
+opencv-python==4.11.0.86
+# used by TrackEval
+pandas>=2.2
+matplotlib>=3.10
+pycocotools>=2.0
+tabulate>=0.9
+# tests
+pytest>=8

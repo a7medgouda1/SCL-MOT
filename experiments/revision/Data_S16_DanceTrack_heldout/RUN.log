@@ -1,0 +1,18 @@
+research/final/revision_tvc_2026_12/extra_dancetrack_heldout_20261210_v1/run_dance.py:21: DeprecationWarning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.numeric._frombuffer.
+  dets=pickle.load(open(DET,'rb')); seqs=sorted(dets); assert len(seqs)==25 and sorted(p.name for p in LAB.iterdir())==seqs,'SEQS'
+DT_official_NATIVE_orig done 20.6 s {'cold': 25, 'clean': 25483}
+DT_official_V7f_orig done 22.1 s {'cold': 25, 'clean': 25452, 'noisy': 31}
+DT_official_NATIVE_half done 6.6 s {'cold': 25, 'clean': 25483}
+DT_official_V7f_half done 23.8 s {'cold': 25, 'clean': 25480, 'noisy': 3}
+DT_ultra_NATIVE_orig done 21.9 s {'cold': 25, 'clean': 25483}
+DT_ultra_V7f_orig done 24.1 s {'cold': 25, 'clean': 25452, 'noisy': 31}
+DT_ultra_NATIVE_half done 21.7 s {'cold': 25, 'clean': 25483}
+DT_ultra_V7f_half done 23.6 s {'cold': 25, 'clean': 25480, 'noisy': 3}
+<PROJECTS>/acmot_external/OC_SORT/trackers/ocsort_tracker/ocsort.py:124: SyntaxWarning: invalid escape sequence '\D'
+  Estimate the track speed direction with observations \Delta t steps away
+DT_ocsort_NATIVE_orig done 22.1 s {'cold': 25, 'clean': 25483}
+DT_ocsort_V7f_orig done 24.0 s {'cold': 25, 'clean': 25452, 'noisy': 31}
+DT_ocsort_NATIVE_half done 5.3 s {'cold': 25, 'clean': 25483}
+DT_ocsort_V7f_half done 24.1 s {'cold': 25, 'clean': 25480, 'noisy': 3}
+TRACKING DONE 240 s
+exit 0

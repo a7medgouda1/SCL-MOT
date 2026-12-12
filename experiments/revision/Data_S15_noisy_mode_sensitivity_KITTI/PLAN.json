@@ -1,0 +1,20 @@
+{
+  "written_before_any_run": "2026-12-10T22:12Z (Mac clock, UTC)",
+  "kind": "Exploratory reviewer follow-up; post-freeze one-factor sensitivity of two noisy-branch constants. Not model selection, not confirmatory; the frozen values are not changed whatever the result.",
+  "reviewer": "R1.3 / R1.6 (fixed constants); closes the gap stated in Sect. 5 that the MOT17 window check does not test the noisy branch.",
+  "why_kitti": "On MOT17 every post-warm-up frame is clean (window check mode counts), so a MOT17 sweep cannot exercise the noisy branch. In the frozen KITTI runs the noisy mode is active in most frames (phase6 V7f audits: YOLOv8n 6067/8008 ByteTrack frames, RT-DETR-L 6419/8008).",
+  "dataset": "KITTI tracking training, 21 sequences (BoT-SORT 20, without 0020, as predeclared in phase6); car and pedestrian; development role as in the manuscript; no protected test data.",
+  "cells": "2 detectors (yolov8, rtdetr) x 3 hosts (bytetrack, ocsort, botsort) x native scores (identity) x 4 variants = 24 comparisons, each versus the frozen V7f on the same detector and host.",
+  "variants": {
+    "cut04": "mode cutoff 0.4 instead of 0.5: clean iff median of the cumulative rho history >= 0.4. Implemented without editing frozen code: the history stores rho*0.5/c, so median(stored) >= 0.5 iff median(rho) >= c (exact; rho_hist is used only for this median).",
+    "cut06": "mode cutoff 0.6 (same implementation, c=0.6).",
+    "cap090": "noisy-frame match-tolerance cap 0.90 instead of 0.95: after the frozen step, in frames where the frozen rule applies the motion tolerance, match = min(cap, 1-(1-host.match)/max(1,r)) with the logged motion ratio r (exact recomputation of the frozen formula with a different cap).",
+    "cap099": "cap 0.99 (same implementation)."
+  },
+  "equivalence_check": "Before the 24 cells: the same subclasses with the frozen values (c=0.5, cap=0.95) must reproduce the frozen V7f tracks byte for byte on all sequences of the yolov8/ocsort cell; abort otherwise.",
+  "reference": "Frozen V7f retracked into this folder (no writes to phase6); its pooled HOTA_avg must equal the phase6 C4 reference for the same cell within 1e-9, else abort.",
+  "statistics": "Primary: class-averaged HOTA difference (variant minus frozen) per cell; paired sequence bootstrap, 10,000 draws, seed 42, 95% percentile interval; Holm over the 24 two-sided HOTA comparisons. Secondary, descriptive: DetA, AssA, MOTA, IDF1, FP, FN, IDS; frame mode counts per cell.",
+  "halt": "Abort on lock mismatch (LOCK_BEFORE 12/12), failed equivalence check, reference mismatch, or evaluator failure; keep failed rows. No extra values chosen after seeing results.",
+  "reporting": "Report whatever the result is, with the max absolute HOTA change and any Holm-significant cell.",
+  "device": "Mac CPU (all hosts used here run on CPU in the frozen KITTI protocol); timing not an endpoint."
+}

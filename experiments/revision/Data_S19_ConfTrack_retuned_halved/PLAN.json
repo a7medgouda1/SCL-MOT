@@ -1,0 +1,14 @@
+{
+  "written_before_any_run": "2026-12-11 (Cairo evening), before any run of this folder",
+  "purpose": "Reviewer R1.5 follow-up. Under halved scores ConfTrack returned no track because no score reached its fixed gates (Data S14). A reviewer can answer that a retuned ConfTrack would recover. This check retunes ConfTrack with oracle knowledge of the shift: every score threshold is multiplied by the known factor 0.5. It measures how much of that oracle-retuned result SCL reaches without being told the shift or seeing labels.",
+  "sequences": {"MOT17-02-FRCNN": 299, "MOT17-04-FRCNN": 524, "MOT17-05-FRCNN": 418, "MOT17-09-FRCNN": 262, "MOT17-10-FRCNN": 326, "MOT17-11-FRCNN": 449, "MOT17-13-FRCNN": 374},
+  "condition": "Same halved scores as Data S14: s -> 0.5*clip(s,1e-6,1-1e-6) on the same ST YOLOX-X published candidates (det_sha below), same GT and evaluator.",
+  "retune": "Oracle threshold scaling by the known factor 0.5 of every ConfTrack setting that is compared with a detection or track confidence in the verified release: detection_low_thr 0.1 -> 0.05, detection_high_thr 0.6 -> 0.3 (also the CWKU threshold, which defaults to detection_high_thr), track_new_thr 0.1 -> 0.05, track_confirm_thr 0.7 -> 0.35. Cost-matrix thresholds (first_matching_*, second_matching_iou_thresh, low_confidence_matching_*) are not confidence thresholds and stay unchanged. Confidence also enters the Kalman noise (NSAK), the confidence-weighted update and the fused cost; these use the halved scores as they are, because the retune changes settings, not the method.",
+  "systems": {"ConfTrackHalvedRetuned": "runner = copy of extra_halved_complete_systems_20261210_v1/conftrack/run_one.py with the four threshold changes above and a new output name; same verified release, ReID weights, CMC files; device MPS, FP32, same device as the original-score and halved ConfTrack runs."},
+  "not_run": "AdapTrack is not part of this check: its FP16 T4 pipeline is separate, and the paper keeps the halved-score statement for it.",
+  "references": ["phase1 BY_official_st_V7f_t_scale05 (ByteTrack with SCL, halved)", "phase1 BY_official_st_NATIVE_t_scale05", "extra_conftrack_full_match_20261202_v1/AGGREGATE.json (ConfTrack original scores, MPS, HOTA 70.750)"],
+  "primary": "Pooled HOTA of BY_official_st_V7f_t_scale05 minus ConfTrackHalvedRetuned; paired sequence bootstrap, 10000 draws, seed 42, 95% percentile interval, n = 7; single primary contrast, no adjustment.",
+  "secondary": "All eight metrics (HOTA DetA AssA MOTA IDF1 FP FN IDS) per sequence and pooled; ConfTrackHalvedRetuned HOTA divided by ConfTrack original HOTA; SCL halved HOTA divided by ConfTrackHalvedRetuned HOTA.",
+  "reporting": "Report whatever the result is. No change to SCL, hosts or ConfTrack after seeing results; each sequence run once.",
+  "det_sha": "28cf2efb256555eb0adbc1769be225754e4ea0295d114393cab02e02add62e1f"
+}

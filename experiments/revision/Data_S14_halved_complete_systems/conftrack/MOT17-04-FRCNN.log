@@ -1,0 +1,127 @@
+Skip loading parameter 'heads.weight' to the model due to incompatible shapes: (487, 2048) in the checkpoint but (0, 2048) in the model! You might want to double check if this is expected.
+
+Loading tracker "ConfTrack"...
+
+Loading feature_extractor "FastReID"...
+	cfg_file: sbs_S50.yml, weights_file: mot17_sbs_S50.pth
+	pretrained extractor weights "mot17_sbs_S50.pth" are loaded!
+Loading CMC model "file" on "MOT17-04-FRCNN"...
+	CMC model loaded!
+tracked 30 /524 ReID calls 0 sec 2.8
+tracked 60 /524 ReID calls 0 sec 5.2
+tracked 90 /524 ReID calls 0 sec 7.5
+tracked 120 /524 ReID calls 0 sec 9.9
+tracked 150 /524 ReID calls 0 sec 13.2
+tracked 180 /524 ReID calls 0 sec 15.8
+tracked 210 /524 ReID calls 0 sec 18.5
+tracked 240 /524 ReID calls 0 sec 20.9
+tracked 270 /524 ReID calls 0 sec 23.4
+tracked 300 /524 ReID calls 0 sec 26.0
+tracked 330 /524 ReID calls 0 sec 28.3
+tracked 360 /524 ReID calls 0 sec 30.5
+tracked 390 /524 ReID calls 0 sec 32.9
+tracked 420 /524 ReID calls 0 sec 35.2
+tracked 450 /524 ReID calls 0 sec 37.4
+tracked 480 /524 ReID calls 0 sec 39.8
+tracked 510 /524 ReID calls 0 sec 42.0
+TRACKER_OK 524 reid calls 0 embeddings 0 sec 43.083674875000725
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 1 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating ConfTrackHalved
+
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+{
+  "status": "COMPLETE_HALVED",
+  "sequence": "MOT17-04-FRCNN",
+  "frames": 524,
+  "ConfTrackHalved": {
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0,
+    "MOTA": 0.0,
+    "IDF1": 0.0,
+    "IDS": 0,
+    "FP": 0,
+    "FN": 24178,
+    "Precision": 0.0,
+    "Recall": 0.0,
+    "Frag": 0
+  },
+  "reference": {
+    "BY_official_st_NATIVE_t_scale05": {
+      "cache_sha256": "4b6c03ec112a1610d1905dbac11b2c750677b76bc04bf44b1d06e413651466ee",
+      "scores": {
+        "HOTA": 0.0,
+        "DetA": 0.0,
+        "AssA": 0.0,
+        "MOTA": 0.0,
+        "IDF1": 0.0,
+        "IDS": 0,
+        "FP": 0,
+        "FN": 24178,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "Frag": 0
+      }
+    },
+    "BY_official_st_V7f_t_scale05": {
+      "cache_sha256": "9b426d1a1c1a84e4dd28d58fee8251838c3e22f49c68b8cf7208267280bfeb6b",
+      "scores": {
+        "HOTA": 79.09392032827064,
+        "DetA": 77.71867373116737,
+        "AssA": 80.84205907284712,
+        "MOTA": 88.89899909008189,
+        "IDF1": 91.49147038356915,
+        "IDS": 27,
+        "FP": 862,
+        "FN": 1795,
+        "Precision": 96.29167562916756,
+        "Recall": 92.57589544213748,
+        "Frag": 100
+      }
+    }
+  },
+  "pilot_device": "mps",
+  "reid_calls": 0,
+  "embeddings": 0,
+  "plan_sha256": "f8fb9f647798850622475c9b08c84a75771d259e031b3a70aa24d96bbaaa934c",
+  "detections_sha256": "28cf2efb256555eb0adbc1769be225754e4ea0295d114393cab02e02add62e1f",
+  "prediction_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "weights_sha256": "eb2e83afe774c85f20b735a7fabc423659c022387187eba449419c18dd6b4fa9",
+  "cmc_sha256": "41a15032ba5923ade7c71098b361300bd71c6ffb3c4a277d2f446399a199033f",
+  "frozen_files_match": 12
+}
+exit 0

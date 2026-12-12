@@ -1,0 +1,15 @@
+{
+  "written_before_any_run": "2026-12-10 (Mac clock, before any tracking or metric on this data with these hosts)",
+  "kind": "Held-out evaluation of the frozen SCL (V7f) with the three registered host settings on a dataset not used in SCL development. One run per cell, no tuning; reported whatever the result.",
+  "exposure": "See EXPOSURE.md. DanceTrack val was never used in SCL development: the V7f freeze (tag 488df9a, 2026-09-28 16:25 UTC) precedes every DanceTrack commit; the only earlier DanceTrack use is post-freeze external-tracker transfer (C-TWiX, TrackTrack) with the same frozen V7f. DanceTrack test GT is not public, so val is used. It is held-out for SCL and for these host settings, not unseen by the project.",
+  "dataset": "DanceTrack val, 25 sequences; GT and seqinfo from the official val.zip (huggingface noahcao/dancetrack) by range requests, images not downloaded.",
+  "detections": "Official TrackTrack (CVPR 2025) released YOLOX detections for DanceTrack val, NMS 0.80 view (tt_dance_val_0.80.pickle, sha256 a692fea4fce8850d0cbdede4b94643db461e1814effbdf149c98c1108fcdc2e4, project mirror release recent-assets-1); columns x1 y1 x2 y2 score class; score floor about 0.10.",
+  "hosts": "The three MOT17 host contracts unchanged (tools/v7/external/mot17_bytetrack_v7.py HOSTS): ByteTrack official (0.6/0.7/0.1/0.8, writer filter), ByteTrack library (0.25/0.25/0.1/0.8), OC-SORT (0.6/0.6/0.6/0.7, writer filter). No DanceTrack-specific retuning of hosts or SCL.",
+  "conditions": "original scores and halved scores (s -> 0.5*clip(s,1e-6,1-1e-6), identical to scale05).",
+  "arms": "native host vs host + frozen V7f, same detections; 3 hosts x 2 score conditions x 2 arms = 12 runs. Systems exactly as in the MOT17 runner: NATIVE, NATIVE@t:scale05, V7f, V7f@t:scale05 (NATIVE = registered pass-through spec through the same layer).",
+  "motion_cue": "None (images not used), exactly as in the MOT17 runner and the earlier TrackTrack DanceTrack run; the motion rule is inactive. Stated with every result.",
+  "statistics": "Primary: pooled HOTA (V7f minus native) per host and score condition; paired sequence bootstrap over the 25 sequences, 10,000 draws, seed 42, 95% percentile interval, two-sided bootstrap p; Holm over the 6 HOTA contrasts. Secondary, descriptive: DetA AssA MOTA IDF1 IDS FP FN, per-sequence wins/ties/losses (tie |dHOTA|<0.01), frame mode counts.",
+  "evaluator": "TrackEval 12c8791 via tools/v7/recent/te_eval.py (MotChallenge2DBox, pedestrian).",
+  "halt": "Abort on LOCK_BEFORE mismatch (12/12), detection hash mismatch, missing sequences or evaluator failure.",
+  "device": "Mac CPU; these hosts need no GPU (IoU + Kalman only), so no Colab GPU is used."
+}

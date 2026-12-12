@@ -1,0 +1,236 @@
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 1 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating AdapTrackHalved
+
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 1 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating AdapTrackHalved
+
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 1 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating AdapTrackHalved
+
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 1 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating AdapTrackHalved
+
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 1 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating AdapTrackHalved
+
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 1 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating AdapTrackHalved
+
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Evaluating 1 tracker(s) on 1 sequence(s) for 1 class(es) on MotChallenge2DBox dataset using the following metrics: HOTA, CLEAR, Identity, Count
+
+
+Evaluating AdapTrackHalved
+
+
+CLEAR Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+
+Identity Config:
+THRESHOLD            : 0.5                           
+PRINT_CONFIG         : True                          
+{
+ "MOT17-02-FRCNN": {
+  "HOTA": 0.0,
+  "MOTA": 0.0,
+  "IDF1": 0.0,
+  "FN": 9880
+ },
+ "MOT17-04-FRCNN": {
+  "HOTA": 0.0,
+  "MOTA": 0.0,
+  "IDF1": 0.0,
+  "FN": 24178
+ },
+ "MOT17-05-FRCNN": {
+  "HOTA": 0.0,
+  "MOTA": 0.0,
+  "IDF1": 0.0,
+  "FN": 3357
+ },
+ "MOT17-09-FRCNN": {
+  "HOTA": 0.0,
+  "MOTA": 0.0,
+  "IDF1": 0.0,
+  "FN": 2879
+ },
+ "MOT17-10-FRCNN": {
+  "HOTA": 0.0,
+  "MOTA": 0.0,
+  "IDF1": 0.0,
+  "FN": 5923
+ },
+ "MOT17-11-FRCNN": {
+  "HOTA": 0.0,
+  "MOTA": 0.0,
+  "IDF1": 0.0,
+  "FN": 4517
+ },
+ "MOT17-13-FRCNN": {
+  "HOTA": 0.0,
+  "MOTA": 0.0,
+  "IDF1": 0.0,
+  "FN": 3156
+ }
+}
+{
+ "MOT17-02-FRCNN": {
+  "candidates": 24957,
+  "at_or_above_0.6_after_halving": 0,
+  "max_halved_score": 0.4761883020401001
+ },
+ "MOT17-04-FRCNN": {
+  "candidates": 27967,
+  "at_or_above_0.6_after_halving": 0,
+  "max_halved_score": 0.47592663764953613
+ },
+ "MOT17-05-FRCNN": {
+  "candidates": 8665,
+  "at_or_above_0.6_after_halving": 0,
+  "max_halved_score": 0.47707271575927734
+ },
+ "MOT17-09-FRCNN": {
+  "candidates": 3382,
+  "at_or_above_0.6_after_halving": 0,
+  "max_halved_score": 0.47882652282714844
+ },
+ "MOT17-10-FRCNN": {
+  "candidates": 13561,
+  "at_or_above_0.6_after_halving": 0,
+  "max_halved_score": 0.47396039962768555
+ },
+ "MOT17-11-FRCNN": {
+  "candidates": 8378,
+  "at_or_above_0.6_after_halving": 0,
+  "max_halved_score": 0.48076510429382324
+ },
+ "MOT17-13-FRCNN": {
+  "candidates": 4676,
+  "at_or_above_0.6_after_halving": 0,
+  "max_halved_score": 0.466947078704834
+ }
+}
+exit 0

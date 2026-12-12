@@ -1,0 +1,29 @@
+{
+  "status": "COMPLETE",
+  "sequence": "MOT17-04-FRCNN",
+  "transform": "orig",
+  "frames": 524,
+  "ConfTrack_orig_colab": {
+    "HOTA": 80.45771508289481,
+    "DetA": 78.43357642433278,
+    "AssA": 82.90122844390048,
+    "MOTA": 90.4706758209943,
+    "IDF1": 92.82076968027381,
+    "IDS": 20,
+    "FP": 922,
+    "FN": 1362,
+    "Precision": 96.11593226051058,
+    "Recall": 94.3667797170982,
+    "Frag": 132
+  },
+  "candidates_at_or_above_high_thr": 23216,
+  "device": "NVIDIA L4",
+  "reid_calls": 524,
+  "embeddings": 23216,
+  "plan_sha256": "4b1eccbae47ea020260422b758ab74623577a3cb429d29844d49128b506ccb66",
+  "detections_sha256": "28cf2efb256555eb0adbc1769be225754e4ea0295d114393cab02e02add62e1f",
+  "prediction_sha256": "6d6085868ec5b3c79f3f7f7da9f88e50e23821606223162214e5e5a1b91a4aa6",
+  "weights_sha256": "eb2e83afe774c85f20b735a7fabc423659c022387187eba449419c18dd6b4fa9",
+  "cmc_sha256": "41a15032ba5923ade7c71098b361300bd71c6ffb3c4a277d2f446399a199033f",
+  "frozen_files_match": 12
+}
