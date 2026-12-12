@@ -1,0 +1,30 @@
+{
+  "title": "Class-wise versus class-agnostic score partitioning, partition-only change (Reviewer 1, comment 6)",
+  "written": "2026-12-12, before any metric of this experiment",
+  "question": "Does estimating the score partition per detector class instead of from the pooled stream change tracking accuracy, when nothing else in the frozen layer changes?",
+  "reference": "V7f, the frozen configuration (configs/universal_acmot_policy_v7.json, acmot_v7.py unchanged).",
+  "variant": {
+    "name": "partition_per_class",
+    "what_changes": [
+      "a separate window of the past post-duplicate logits per detector class (same window length, 10 frames, appended every frame, empty when the class has no candidate)",
+      "nested-Otsu bands (t1, t2), rho, its running median and the clean/noisy/cold mode computed per class from that class's window with the V7f rules",
+      "each candidate's association and birth gate, discard threshold, score handling (raw in clean or cold, ECDF band remap in noisy) and rescue band use the values of its own class"
+    ],
+    "what_stays_as_V7f": [
+      "duplicate handling: the same rules on the whole frame, including cross-class handling, selected by the pooled-stream mode exactly as in V7f",
+      "motion-conditioned match tolerance: computed and gated by the pooled-stream mode exactly as in V7f",
+      "the ECDF reference (pooled over all classes), the host contract, the emission floor, track context and every other parameter"
+    ],
+    "host_interface": "Because classes can receive different gates in one frame, the host receives one gate per candidate instead of one per frame. ByteTrack and BoT-SORT (Ultralytics 8.3.200): the first-stage threshold is set to the per-candidate array (the comparisons are elementwise); the birth threshold is not needed because every KITTI host contract has association = birth, so a candidate passing its association gate also passes its birth gate. OC-SORT: its single threshold det_thresh is set to the per-candidate array. No tracker code is edited; with equal gates for all candidates the host behaves exactly as with the scalar gate."
+  },
+  "checks_before_results": [
+    "unit test: on cached streams with one class the variant gives the same kept candidates, scores, gates and match tolerance as V7f in every frame",
+    "runner test: with V7f decisions expressed as per-candidate gates, track files are identical to the standard runner",
+    "reproduction: the V7f arm produced here matches the stored V7f metrics of research/final/revision_tvc_2026_12/phase6/C4_core_results.json in every cell (HOTA to 1e-6); if not, stop and report"
+  ],
+  "cells": "KITTI tracking training; detectors YOLOv8n and RT-DETR-L (existing native caches); hosts ByteTrack (library setting), OC-SORT and BoT-SORT (BoT-SORT without sequence 0020, as in the paper); original scores and halved scores: 12 cells, n = 21 sequences (20 for BoT-SORT).",
+  "metrics": ["HOTA", "DetA", "AssA", "MOTA", "IDF1", "FP", "FN", "IDS"],
+  "statistics": "variant minus V7f, pooled over sequences with the paper's evaluator (TrackEval 12c8791, car and pedestrian averaged as in Table 12); paired sequence bootstrap, 10,000 draws, seed 42 (seeds 1-4 reported as a check); two-sided p = 2 min(P(d<=0), P(d>=0)); Holm adjustment within this 12-cell family per metric.",
+  "reporting": "All 12 cells reported whatever their sign. No parameter is tuned. The variant is a design alternative, not a proposed change to SCL.",
+  "stop_rules": "Stop and report without results if a check fails or a run errors."
+}

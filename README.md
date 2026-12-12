@@ -80,7 +80,8 @@ for image in frames:
     motion, prev = motion_cue(image, prev)
     d = layer.step(boxes, scores, motion=motion, classes=classes)
     # pass boxes[d.keep] with scores d.scores to the tracker, using d.assoc and d.birth as its
-    # score thresholds and d.match as its IoU-match tolerance (1 - minimum IoU)
+    # score thresholds; d.match is the adapter's matching tolerance, and its conversion to a
+    # native tracker parameter is host-specific (Table 3(b) of the paper)
     tracks = tracker.update(boxes[d.keep], d.scores, d.assoc, d.birth, d.match)
     layer.observe(track_boxes, track_ids)            # the tracker's output for this frame
 ```
@@ -102,6 +103,9 @@ driver's header; their code is not included here.
 
 ## Reproducing the results
 
+`REPRODUCE.md` gives a command sequence, checked from a fresh copy, that reproduces the MOT17 rows
+of Table 7 with their expected values, and explains what the archived scripts below need.
+
 Every comparison is paired (same detections and host, layer off and on), and every interval is the
 paired sequence bootstrap with 10,000 resamples and seed 42.
 
@@ -117,8 +121,9 @@ paired sequence bootstrap with 10,000 resamples and seed 42.
 | Table 14 (quantile mapping) | `experiments/revision/phase1/c2_quantile_control.py`, `loso_sanity.py`, `experiments/revision/phase6/kitti_c4_qm.py` |
 | Table 15 and Table S8 (runtime) | `tools/v7/benchmark.py`, `experiments/revision/phase4/mac_benchmark_*` |
 | Table S1 (Holm-adjusted decisions) | `experiments/revision/phase4/multiplicity_seeds.py` |
-| Table S4 (failure diagnostics) | `experiments/revision/phase7_failure/failure_diagnostics.py` |
-| Data S14 to S20 | `experiments/revision/Data_S14_*` to `Data_S20_*`, each with its plan, scripts, logs and `RESULTS.json` |
+| Table S4 (input and motion-cue diagnostics) | `experiments/revision/phase7_failure/failure_diagnostics.py` |
+| Data S14 to S22 | `experiments/revision/Data_S14_*` to `Data_S22_*`; S14 to S21 each with its plan, scripts, logs and `RESULTS.json` |
+| Table 12, per-class partition row | `experiments/revision/Data_S21_per_class_partition_KITTI/` |
 
 The scripts in `experiments/revision/` are kept as they were run. Machine-specific locations in them
 are written as `<REPO>`, `<PROJECTS>`, `<WORK>` and `<HOME>`; replace these with your own paths

@@ -1,0 +1,154 @@
+{
+  "host": "official",
+  "variant": "expanding",
+  "assoc_threshold": 0.6,
+  "counts": {
+    "MOT17-02-FRCNN": {
+      "frames": 299,
+      "before": 6713,
+      "after": 14323,
+      "gt": 9880,
+      "candidates": 24957,
+      "cold": 1,
+      "mean_before": 22.451505016722408,
+      "mean_after": 47.903010033444815,
+      "mean_gt": 33.04347826086956,
+      "mean_candidates": 83.46822742474916,
+      "reference_candidate_count": 66629,
+      "reference_sequences": [
+        "MOT17-04-FRCNN",
+        "MOT17-05-FRCNN",
+        "MOT17-09-FRCNN",
+        "MOT17-10-FRCNN",
+        "MOT17-11-FRCNN",
+        "MOT17-13-FRCNN"
+      ]
+    },
+    "MOT17-04-FRCNN": {
+      "frames": 524,
+      "before": 23216,
+      "after": 9889,
+      "gt": 24178,
+      "candidates": 27967,
+      "cold": 1,
+      "mean_before": 44.30534351145038,
+      "mean_after": 18.87213740458015,
+      "mean_gt": 46.1412213740458,
+      "mean_candidates": 53.37213740458015,
+      "reference_candidate_count": 63619,
+      "reference_sequences": [
+        "MOT17-02-FRCNN",
+        "MOT17-05-FRCNN",
+        "MOT17-09-FRCNN",
+        "MOT17-10-FRCNN",
+        "MOT17-11-FRCNN",
+        "MOT17-13-FRCNN"
+      ]
+    },
+    "MOT17-05-FRCNN": {
+      "frames": 418,
+      "before": 2835,
+      "after": 4437,
+      "gt": 3357,
+      "candidates": 8665,
+      "cold": 1,
+      "mean_before": 6.782296650717703,
+      "mean_after": 10.614832535885167,
+      "mean_gt": 8.0311004784689,
+      "mean_candidates": 20.729665071770334,
+      "reference_candidate_count": 82921,
+      "reference_sequences": [
+        "MOT17-02-FRCNN",
+        "MOT17-04-FRCNN",
+        "MOT17-09-FRCNN",
+        "MOT17-10-FRCNN",
+        "MOT17-11-FRCNN",
+        "MOT17-13-FRCNN"
+      ]
+    },
+    "MOT17-09-FRCNN": {
+      "frames": 262,
+      "before": 2331,
+      "after": 1498,
+      "gt": 2879,
+      "candidates": 3382,
+      "cold": 1,
+      "mean_before": 8.896946564885496,
+      "mean_after": 5.717557251908397,
+      "mean_gt": 10.988549618320612,
+      "mean_candidates": 12.908396946564885,
+      "reference_candidate_count": 88204,
+      "reference_sequences": [
+        "MOT17-02-FRCNN",
+        "MOT17-04-FRCNN",
+        "MOT17-05-FRCNN",
+        "MOT17-10-FRCNN",
+        "MOT17-11-FRCNN",
+        "MOT17-13-FRCNN"
+      ]
+    },
+    "MOT17-10-FRCNN": {
+      "frames": 326,
+      "before": 4572,
+      "after": 7579,
+      "gt": 5923,
+      "candidates": 13561,
+      "cold": 1,
+      "mean_before": 14.024539877300613,
+      "mean_after": 23.24846625766871,
+      "mean_gt": 18.16871165644172,
+      "mean_candidates": 41.59815950920245,
+      "reference_candidate_count": 78025,
+      "reference_sequences": [
+        "MOT17-02-FRCNN",
+        "MOT17-04-FRCNN",
+        "MOT17-05-FRCNN",
+        "MOT17-09-FRCNN",
+        "MOT17-11-FRCNN",
+        "MOT17-13-FRCNN"
+      ]
+    },
+    "MOT17-11-FRCNN": {
+      "frames": 449,
+      "before": 4102,
+      "after": 4166,
+      "gt": 4517,
+      "candidates": 8378,
+      "cold": 1,
+      "mean_before": 9.135857461024498,
+      "mean_after": 9.278396436525613,
+      "mean_gt": 10.060133630289533,
+      "mean_candidates": 18.65924276169265,
+      "reference_candidate_count": 83208,
+      "reference_sequences": [
+        "MOT17-02-FRCNN",
+        "MOT17-04-FRCNN",
+        "MOT17-05-FRCNN",
+        "MOT17-09-FRCNN",
+        "MOT17-10-FRCNN",
+        "MOT17-13-FRCNN"
+      ]
+    },
+    "MOT17-13-FRCNN": {
+      "frames": 374,
+      "before": 2650,
+      "after": 2166,
+      "gt": 3156,
+      "candidates": 4676,
+      "cold": 1,
+      "mean_before": 7.0855614973262036,
+      "mean_after": 5.791443850267379,
+      "mean_gt": 8.438502673796792,
+      "mean_candidates": 12.502673796791443,
+      "reference_candidate_count": 86910,
+      "reference_sequences": [
+        "MOT17-02-FRCNN",
+        "MOT17-04-FRCNN",
+        "MOT17-05-FRCNN",
+        "MOT17-09-FRCNN",
+        "MOT17-10-FRCNN",
+        "MOT17-11-FRCNN"
+      ]
+    }
+  }
+}

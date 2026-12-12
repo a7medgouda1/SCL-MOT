@@ -1,0 +1,35 @@
+{'det': 'yolov8', 'system': 'V7f', 'seq': '0001', 'identical': True, 'array_frames': 442, 'lines': (1920, 1920)}
+{'det': 'yolov8', 'system': 'V7f', 'seq': '0011', 'identical': True, 'array_frames': 373, 'lines': (1821, 1821)}
+{'det': 'yolov8', 'system': 'V7f', 'seq': '0019', 'identical': True, 'array_frames': 1056, 'lines': (5754, 5754)}
+{'det': 'yolov8', 'system': 'V7f@t:scale05', 'seq': '0001', 'identical': True, 'array_frames': 447, 'lines': (2372, 2372)}
+{'det': 'yolov8', 'system': 'V7f@t:scale05', 'seq': '0011', 'identical': True, 'array_frames': 373, 'lines': (2396, 2396)}
+{'det': 'yolov8', 'system': 'V7f@t:scale05', 'seq': '0019', 'identical': True, 'array_frames': 1056, 'lines': (6794, 6794)}
+<PROJECTS>/acmot_external/OC_SORT/trackers/ocsort_tracker/ocsort.py:124: SyntaxWarning: invalid escape sequence '\D'
+  Estimate the track speed direction with observations \Delta t steps away
+<PROJECTS>/acmot_external/OC_SORT/trackers/ocsort_tracker/ocsort.py:42: RuntimeWarning: invalid value encountered in sqrt
+  w = np.sqrt(x[2] * x[3])
+{'det': 'yolov8', 'system': 'V7f@trk:ocsort', 'seq': '0001', 'identical': True, 'array_frames': 442, 'lines': (1599, 1599)}
+{'det': 'yolov8', 'system': 'V7f@trk:ocsort', 'seq': '0011', 'identical': True, 'array_frames': 373, 'lines': (1541, 1541)}
+{'det': 'yolov8', 'system': 'V7f@trk:ocsort', 'seq': '0019', 'identical': True, 'array_frames': 1056, 'lines': (4964, 4964)}
+{'det': 'yolov8', 'system': 'V7f@t:scale05@trk:ocsort', 'seq': '0001', 'identical': True, 'array_frames': 447, 'lines': (2263, 2263)}
+{'det': 'yolov8', 'system': 'V7f@t:scale05@trk:ocsort', 'seq': '0011', 'identical': True, 'array_frames': 373, 'lines': (2026, 2026)}
+{'det': 'yolov8', 'system': 'V7f@t:scale05@trk:ocsort', 'seq': '0019', 'identical': True, 'array_frames': 1056, 'lines': (5877, 5877)}
+{'det': 'yolov8', 'system': 'V7f@trk:botsort', 'seq': '0001', 'identical': True, 'array_frames': 442, 'lines': (1996, 1996)}
+{'det': 'yolov8', 'system': 'V7f@trk:botsort', 'seq': '0011', 'identical': True, 'array_frames': 373, 'lines': (1850, 1850)}
+{'det': 'yolov8', 'system': 'V7f@trk:botsort', 'seq': '0019', 'identical': True, 'array_frames': 1056, 'lines': (5904, 5904)}
+{'det': 'rtdetr', 'system': 'V7f', 'seq': '0001', 'identical': True, 'array_frames': 447, 'lines': (2736, 2736)}
+{'det': 'rtdetr', 'system': 'V7f', 'seq': '0011', 'identical': True, 'array_frames': 373, 'lines': (2856, 2856)}
+{'det': 'rtdetr', 'system': 'V7f', 'seq': '0019', 'identical': True, 'array_frames': 1059, 'lines': (6600, 6600)}
+{'det': 'rtdetr', 'system': 'V7f@t:scale05', 'seq': '0001', 'identical': True, 'array_frames': 447, 'lines': (4030, 4030)}
+{'det': 'rtdetr', 'system': 'V7f@t:scale05', 'seq': '0011', 'identical': True, 'array_frames': 373, 'lines': (3489, 3489)}
+{'det': 'rtdetr', 'system': 'V7f@t:scale05', 'seq': '0019', 'identical': True, 'array_frames': 1059, 'lines': (9469, 9469)}
+{'det': 'rtdetr', 'system': 'V7f@trk:ocsort', 'seq': '0001', 'identical': True, 'array_frames': 447, 'lines': (2336, 2336)}
+{'det': 'rtdetr', 'system': 'V7f@trk:ocsort', 'seq': '0011', 'identical': True, 'array_frames': 373, 'lines': (2318, 2318)}
+{'det': 'rtdetr', 'system': 'V7f@trk:ocsort', 'seq': '0019', 'identical': True, 'array_frames': 1059, 'lines': (5790, 5790)}
+{'det': 'rtdetr', 'system': 'V7f@t:scale05@trk:ocsort', 'seq': '0001', 'identical': True, 'array_frames': 447, 'lines': (3514, 3514)}
+{'det': 'rtdetr', 'system': 'V7f@t:scale05@trk:ocsort', 'seq': '0011', 'identical': True, 'array_frames': 373, 'lines': (3157, 3157)}
+{'det': 'rtdetr', 'system': 'V7f@t:scale05@trk:ocsort', 'seq': '0019', 'identical': True, 'array_frames': 1059, 'lines': (8090, 8090)}
+{'det': 'rtdetr', 'system': 'V7f@trk:botsort', 'seq': '0001', 'identical': True, 'array_frames': 447, 'lines': (2773, 2773)}
+{'det': 'rtdetr', 'system': 'V7f@trk:botsort', 'seq': '0011', 'identical': True, 'array_frames': 373, 'lines': (2969, 2969)}
+{'det': 'rtdetr', 'system': 'V7f@trk:botsort', 'seq': '0019', 'identical': True, 'array_frames': 1059, 'lines': (6825, 6825)}
+ARRAY PATH PASS

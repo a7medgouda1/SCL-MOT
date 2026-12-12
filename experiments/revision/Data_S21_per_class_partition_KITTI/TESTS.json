@@ -1,0 +1,347 @@
+{
+ "unit": [
+  {
+   "det": "yolov8",
+   "tf": null,
+   "host": "bytetrack",
+   "seq": "0000",
+   "frames": 154,
+   "mismatches": 0
+  },
+  {
+   "det": "yolov8",
+   "tf": null,
+   "host": "bytetrack",
+   "seq": "0001",
+   "frames": 447,
+   "mismatches": 0
+  },
+  {
+   "det": "yolov8",
+   "tf": null,
+   "host": "bytetrack",
+   "seq": "0011",
+   "frames": 373,
+   "mismatches": 0
+  },
+  {
+   "det": "yolov8",
+   "tf": null,
+   "host": "bytetrack",
+   "seq": "0019",
+   "frames": 1059,
+   "mismatches": 0
+  },
+  {
+   "det": "yolov8",
+   "tf": null,
+   "host": "ocsort",
+   "seq": "0000",
+   "frames": 154,
+   "mismatches": 0
+  },
+  {
+   "det": "yolov8",
+   "tf": null,
+   "host": "ocsort",
+   "seq": "0001",
+   "frames": 447,
+   "mismatches": 0
+  },
+  {
+   "det": "yolov8",
+   "tf": null,
+   "host": "ocsort",
+   "seq": "0011",
+   "frames": 373,
+   "mismatches": 0
+  },
+  {
+   "det": "yolov8",
+   "tf": null,
+   "host": "ocsort",
+   "seq": "0019",
+   "frames": 1059,
+   "mismatches": 0
+  },
+  {
+   "det": "yolov8",
+   "tf": "scale05",
+   "host": "bytetrack",
+   "seq": "0000",
+   "frames": 154,
+   "mismatches": 0
+  },
+  {
+   "det": "yolov8",
+   "tf": "scale05",
+   "host": "bytetrack",
+   "seq": "0001",
+   "frames": 447,
+   "mismatches": 0
+  },
+  {
+   "det": "yolov8",
+   "tf": "scale05",
+   "host": "bytetrack",
+   "seq": "0011",
+   "frames": 373,
+   "mismatches": 0
+  },
+  {
+   "det": "yolov8",
+   "tf": "scale05",
+   "host": "bytetrack",
+   "seq": "0019",
+   "frames": 1059,
+   "mismatches": 0
+  },
+  {
+   "det": "yolov8",
+   "tf": "scale05",
+   "host": "ocsort",
+   "seq": "0000",
+   "frames": 154,
+   "mismatches": 0
+  },
+  {
+   "det": "yolov8",
+   "tf": "scale05",
+   "host": "ocsort",
+   "seq": "0001",
+   "frames": 447,
+   "mismatches": 0
+  },
+  {
+   "det": "yolov8",
+   "tf": "scale05",
+   "host": "ocsort",
+   "seq": "0011",
+   "frames": 373,
+   "mismatches": 0
+  },
+  {
+   "det": "yolov8",
+   "tf": "scale05",
+   "host": "ocsort",
+   "seq": "0019",
+   "frames": 1059,
+   "mismatches": 0
+  },
+  {
+   "det": "rtdetr",
+   "tf": null,
+   "host": "bytetrack",
+   "seq": "0000",
+   "frames": 154,
+   "mismatches": 0
+  },
+  {
+   "det": "rtdetr",
+   "tf": null,
+   "host": "bytetrack",
+   "seq": "0001",
+   "frames": 447,
+   "mismatches": 0
+  },
+  {
+   "det": "rtdetr",
+   "tf": null,
+   "host": "bytetrack",
+   "seq": "0011",
+   "frames": 373,
+   "mismatches": 0
+  },
+  {
+   "det": "rtdetr",
+   "tf": null,
+   "host": "bytetrack",
+   "seq": "0019",
+   "frames": 1059,
+   "mismatches": 0
+  },
+  {
+   "det": "rtdetr",
+   "tf": null,
+   "host": "ocsort",
+   "seq": "0000",
+   "frames": 154,
+   "mismatches": 0
+  },
+  {
+   "det": "rtdetr",
+   "tf": null,
+   "host": "ocsort",
+   "seq": "0001",
+   "frames": 447,
+   "mismatches": 0
+  },
+  {
+   "det": "rtdetr",
+   "tf": null,
+   "host": "ocsort",
+   "seq": "0011",
+   "frames": 373,
+   "mismatches": 0
+  },
+  {
+   "det": "rtdetr",
+   "tf": null,
+   "host": "ocsort",
+   "seq": "0019",
+   "frames": 1059,
+   "mismatches": 0
+  },
+  {
+   "det": "rtdetr",
+   "tf": "scale05",
+   "host": "bytetrack",
+   "seq": "0000",
+   "frames": 154,
+   "mismatches": 0
+  },
+  {
+   "det": "rtdetr",
+   "tf": "scale05",
+   "host": "bytetrack",
+   "seq": "0001",
+   "frames": 447,
+   "mismatches": 0
+  },
+  {
+   "det": "rtdetr",
+   "tf": "scale05",
+   "host": "bytetrack",
+   "seq": "0011",
+   "frames": 373,
+   "mismatches": 0
+  },
+  {
+   "det": "rtdetr",
+   "tf": "scale05",
+   "host": "bytetrack",
+   "seq": "0019",
+   "frames": 1059,
+   "mismatches": 0
+  },
+  {
+   "det": "rtdetr",
+   "tf": "scale05",
+   "host": "ocsort",
+   "seq": "0000",
+   "frames": 154,
+   "mismatches": 0
+  },
+  {
+   "det": "rtdetr",
+   "tf": "scale05",
+   "host": "ocsort",
+   "seq": "0001",
+   "frames": 447,
+   "mismatches": 0
+  },
+  {
+   "det": "rtdetr",
+   "tf": "scale05",
+   "host": "ocsort",
+   "seq": "0011",
+   "frames": 373,
+   "mismatches": 0
+  },
+  {
+   "det": "rtdetr",
+   "tf": "scale05",
+   "host": "ocsort",
+   "seq": "0019",
+   "frames": 1059,
+   "mismatches": 0
+  }
+ ],
+ "runner": [
+  {
+   "det": "yolov8",
+   "system": "V7f",
+   "seq": "0001",
+   "identical": true,
+   "array_frames": 0
+  },
+  {
+   "det": "yolov8",
+   "system": "V7f",
+   "seq": "0019",
+   "identical": true,
+   "array_frames": 0
+  },
+  {
+   "det": "yolov8",
+   "system": "V7f@t:scale05@trk:ocsort",
+   "seq": "0001",
+   "identical": true,
+   "array_frames": 0
+  },
+  {
+   "det": "yolov8",
+   "system": "V7f@t:scale05@trk:ocsort",
+   "seq": "0019",
+   "identical": true,
+   "array_frames": 0
+  },
+  {
+   "det": "yolov8",
+   "system": "V7f@trk:botsort",
+   "seq": "0001",
+   "identical": true,
+   "array_frames": 0
+  },
+  {
+   "det": "yolov8",
+   "system": "V7f@trk:botsort",
+   "seq": "0019",
+   "identical": true,
+   "array_frames": 0
+  },
+  {
+   "det": "rtdetr",
+   "system": "V7f",
+   "seq": "0001",
+   "identical": true,
+   "array_frames": 0
+  },
+  {
+   "det": "rtdetr",
+   "system": "V7f",
+   "seq": "0019",
+   "identical": true,
+   "array_frames": 0
+  },
+  {
+   "det": "rtdetr",
+   "system": "V7f@t:scale05@trk:ocsort",
+   "seq": "0001",
+   "identical": true,
+   "array_frames": 0
+  },
+  {
+   "det": "rtdetr",
+   "system": "V7f@t:scale05@trk:ocsort",
+   "seq": "0019",
+   "identical": true,
+   "array_frames": 0
+  },
+  {
+   "det": "rtdetr",
+   "system": "V7f@trk:botsort",
+   "seq": "0001",
+   "identical": true,
+   "array_frames": 0
+  },
+  {
+   "det": "rtdetr",
+   "system": "V7f@trk:botsort",
+   "seq": "0019",
+   "identical": true,
+   "array_frames": 0
+  }
+ ],
+ "passed": true
+}

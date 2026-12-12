@@ -1,0 +1,154 @@
+{
+  "host": "ultra",
+  "variant": "expanding",
+  "assoc_threshold": 0.25,
+  "counts": {
+    "MOT17-02-FRCNN": {
+      "frames": 299,
+      "before": 9953,
+      "after": 15932,
+      "gt": 9880,
+      "candidates": 24957,
+      "cold": 1,
+      "mean_before": 33.2876254180602,
+      "mean_after": 53.28428093645485,
+      "mean_gt": 33.04347826086956,
+      "mean_candidates": 83.46822742474916,
+      "reference_candidate_count": 66629,
+      "reference_sequences": [
+        "MOT17-04-FRCNN",
+        "MOT17-05-FRCNN",
+        "MOT17-09-FRCNN",
+        "MOT17-10-FRCNN",
+        "MOT17-11-FRCNN",
+        "MOT17-13-FRCNN"
+      ]
+    },
+    "MOT17-04-FRCNN": {
+      "frames": 524,
+      "before": 24624,
+      "after": 12425,
+      "gt": 24178,
+      "candidates": 27967,
+      "cold": 1,
+      "mean_before": 46.99236641221374,
+      "mean_after": 23.7118320610687,
+      "mean_gt": 46.1412213740458,
+      "mean_candidates": 53.37213740458015,
+      "reference_candidate_count": 63619,
+      "reference_sequences": [
+        "MOT17-02-FRCNN",
+        "MOT17-05-FRCNN",
+        "MOT17-09-FRCNN",
+        "MOT17-10-FRCNN",
+        "MOT17-11-FRCNN",
+        "MOT17-13-FRCNN"
+      ]
+    },
+    "MOT17-05-FRCNN": {
+      "frames": 418,
+      "before": 3207,
+      "after": 5277,
+      "gt": 3357,
+      "candidates": 8665,
+      "cold": 1,
+      "mean_before": 7.672248803827751,
+      "mean_after": 12.624401913875598,
+      "mean_gt": 8.0311004784689,
+      "mean_candidates": 20.729665071770334,
+      "reference_candidate_count": 82921,
+      "reference_sequences": [
+        "MOT17-02-FRCNN",
+        "MOT17-04-FRCNN",
+        "MOT17-09-FRCNN",
+        "MOT17-10-FRCNN",
+        "MOT17-11-FRCNN",
+        "MOT17-13-FRCNN"
+      ]
+    },
+    "MOT17-09-FRCNN": {
+      "frames": 262,
+      "before": 2497,
+      "after": 1828,
+      "gt": 2879,
+      "candidates": 3382,
+      "cold": 1,
+      "mean_before": 9.530534351145038,
+      "mean_after": 6.977099236641221,
+      "mean_gt": 10.988549618320612,
+      "mean_candidates": 12.908396946564885,
+      "reference_candidate_count": 88204,
+      "reference_sequences": [
+        "MOT17-02-FRCNN",
+        "MOT17-04-FRCNN",
+        "MOT17-05-FRCNN",
+        "MOT17-10-FRCNN",
+        "MOT17-11-FRCNN",
+        "MOT17-13-FRCNN"
+      ]
+    },
+    "MOT17-10-FRCNN": {
+      "frames": 326,
+      "before": 5842,
+      "after": 8601,
+      "gt": 5923,
+      "candidates": 13561,
+      "cold": 1,
+      "mean_before": 17.920245398773005,
+      "mean_after": 26.383435582822084,
+      "mean_gt": 18.16871165644172,
+      "mean_candidates": 41.59815950920245,
+      "reference_candidate_count": 78025,
+      "reference_sequences": [
+        "MOT17-02-FRCNN",
+        "MOT17-04-FRCNN",
+        "MOT17-05-FRCNN",
+        "MOT17-09-FRCNN",
+        "MOT17-11-FRCNN",
+        "MOT17-13-FRCNN"
+      ]
+    },
+    "MOT17-11-FRCNN": {
+      "frames": 449,
+      "before": 4890,
+      "after": 5059,
+      "gt": 4517,
+      "candidates": 8378,
+      "cold": 1,
+      "mean_before": 10.89086859688196,
+      "mean_after": 11.267260579064589,
+      "mean_gt": 10.060133630289533,
+      "mean_candidates": 18.65924276169265,
+      "reference_candidate_count": 83208,
+      "reference_sequences": [
+        "MOT17-02-FRCNN",
+        "MOT17-04-FRCNN",
+        "MOT17-05-FRCNN",
+        "MOT17-09-FRCNN",
+        "MOT17-10-FRCNN",
+        "MOT17-13-FRCNN"
+      ]
+    },
+    "MOT17-13-FRCNN": {
+      "frames": 374,
+      "before": 3086,
+      "after": 2571,
+      "gt": 3156,
+      "candidates": 4676,
+      "cold": 1,
+      "mean_before": 8.251336898395722,
+      "mean_after": 6.874331550802139,
+      "mean_gt": 8.438502673796792,
+      "mean_candidates": 12.502673796791443,
+      "reference_candidate_count": 86910,
+      "reference_sequences": [
+        "MOT17-02-FRCNN",
+        "MOT17-04-FRCNN",
+        "MOT17-05-FRCNN",
+        "MOT17-09-FRCNN",
+        "MOT17-10-FRCNN",
+        "MOT17-11-FRCNN"
+      ]
+    }
+  }
+}
